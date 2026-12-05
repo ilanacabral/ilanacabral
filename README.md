@@ -12,20 +12,37 @@
 
 ## ⚡ Technologies I love and use
   
-<div style="display: inline_block"><br>
-  <img align="center" alt="Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-plain.svg">
-  <img align="center" alt="Spring" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg">
-  <img align="center" alt="Docker" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
-  <img align="center" alt="AWS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg">
-  <img align="center" alt="MySQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
- <img align="center" alt="Ilana-AI" height="40" width="40" src="https://api.iconify.design/fluent-emoji/sparkles.svg">
- <img align="center" alt="Ilana-Claude" height="40" width="40" src="https://api.iconify.design/logos/claude-icon.svg">
- <img align="center" alt="Ilana-Gemini" height="40" width="40" src="https://api.iconify.design/logos/google-gemini.svg">
- <img align="center" alt="Ilana-Blockchain" height="40" width="40" src="https://api.iconify.design/flat-color-icons/mind-map.svg">
- <img align="center" alt="Ilana-Stellar" height="40" width="40" src="https://api.iconify.design/token/stellar.svg?color=%23ffffff">
- <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
- 
-                                                              
+**Backend & Databases**
+<div align="left">
+  <img align="center" alt="Ilana-Java" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg">&nbsp;
+  <img align="center" alt="Ilana-Spring" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg">&nbsp;
+  <img align="center" alt="Ilana-Python" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg">&nbsp;
+  <img align="center" alt="Ilana-MySQL" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg">
+</div>
+
+<br>
+
+**AI & Agents**
+<div align="left">
+  <img align="center" alt="Ilana-AI" height="40" width="40" src="https://api.iconify.design/fluent-emoji/sparkles.svg">&nbsp;
+  <img align="center" alt="Ilana-Claude" height="40" width="40" src="https://api.iconify.design/logos/claude-icon.svg">&nbsp;
+  <img align="center" alt="Ilana-Gemini" height="40" width="40" src="https://api.iconify.design/logos/google-gemini.svg">
+</div>
+
+<br>
+
+**Blockchain**
+<div align="left">
+  <img align="center" alt="Ilana-Blockchain" height="40" width="40" src="https://api.iconify.design/flat-color-icons/mind-map.svg">&nbsp;
+  <img align="center" alt="Ilana-Stellar" height="40" width="40" src="https://api.iconify.design/token-branded/stellar.svg">
+</div>
+
+<br>
+
+**Cloud & DevOps**
+<div align="left">
+  <img align="center" alt="Ilana-AWS" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg">&nbsp;
+  <img align="center" alt="Ilana-Docker" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg">
 </div>
  
 <!--
