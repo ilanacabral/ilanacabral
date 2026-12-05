@@ -21,6 +21,7 @@
  <img align="center" alt="Ilana-AI" height="40" width="40" src="https://api.iconify.design/fluent-emoji/sparkles.svg">
  <img align="center" alt="Ilana-Claude" height="40" width="40" src="https://api.iconify.design/logos/claude-icon.svg">
  <img align="center" alt="Ilana-Gemini" height="40" width="40" src="https://api.iconify.design/logos/google-gemini.svg">
+ <img align="center" alt="Ilana-Blockchain" height="40" width="40" src="https://api.iconify.design/flat-color-icons/mind-map.svg">
  <img align="center" alt="Ilana-Stellar" height="40" width="40" src="https://api.iconify.design/token/stellar.svg?color=%23ffffff">
  <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
  
