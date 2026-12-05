@@ -1,6 +1,6 @@
 ### Hi there, I´m Ilana, welcome to by GitHub 👋
 
- 🔭 I’m currently working on GFT Brazil
+ 🔭 I’m currently working on Zup Innovation
  
  🌱 I’m currently learning Spark with Scala, Airflow and Python
  
