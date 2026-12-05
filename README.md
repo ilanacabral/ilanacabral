@@ -2,7 +2,7 @@
 
  🔭 I’m currently working on Zup Innovation
  
- 🌱 I’m currently learning IA Engineering
+ 🌱 I’m currently learning IA Engineering, Blockchain and other related technologies
  
  📫 How to reach me: https://www.linkedin.com/in/ilanacabral/
  
