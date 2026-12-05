@@ -2,7 +2,7 @@
 
  🔭 I’m currently working on Zup Innovation
  
- 🌱 I’m currently learning Spark with Scala, Airflow and Python
+ 🌱 I’m currently learning IA Engineering
  
  📫 How to reach me: https://www.linkedin.com/in/ilanacabral/
  
