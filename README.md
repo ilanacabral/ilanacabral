@@ -8,7 +8,6 @@
  
  <hr />
 
-### 💻 Technologies I love and use
 
 ### 💻 Technologies I love and use
 
