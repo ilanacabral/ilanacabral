@@ -19,6 +19,8 @@
   <img align="center" alt="AWS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg">
   <img align="center" alt="MySQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
  <img align="center" alt="Ilana-AI" height="40" width="40" src="https://api.iconify.design/fluent-emoji/sparkles.svg">
+ <img align="center" alt="Ilana-Claude" height="40" width="40" src="https://api.iconify.design/logos/claude-icon.svg">
+ <img align="center" alt="Ilana-Gemini" height="40" width="40" src="https://api.iconify.design/logos/google-gemini.svg">
  <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
  
                                                               
