@@ -10,13 +10,13 @@
 
 ### 💻 Technologies I love and use
 
-| Backend & Databases | AI & Agents |
+| *Backend* | *Databases* |
 | :--- | :--- |
-| <img alt="Java" height="38" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"> <img alt="Spring" height="38" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg"> <img alt="Python" height="38" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"> <img alt="MySQL" height="38" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"> | <img alt="AI" height="38" width="38" src="https://api.iconify.design/fluent-emoji/sparkles.svg"> <img alt="Claude" height="38" width="38" src="https://api.iconify.design/logos/claude-icon.svg"> <img alt="Gemini" height="38" width="38" src="https://api.iconify.design/logos/google-gemini.svg"> |
+| <img alt="Java" height="38" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"> <img alt="Spring" height="38" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg"> <img alt="Python" height="38" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"> | <img alt="MySQL" height="38" width="38" src="https://api.iconify.design/skill-icons/mysql-light.svg"> <img alt="SQL Server" height="38" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg"> <img alt="DynamoDB" height="38" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dynamodb/dynamodb-original.svg"> |
 
-| Blockchain | Cloud & DevOps |
+| *AI & Agents* | *Blockchain & Cloud* |
 | :--- | :--- |
-| <img alt="Blockchain" height="38" width="38" src="https://api.iconify.design/flat-color-icons/mind-map.svg"> <img alt="Stellar" height="38" width="38" src="https://api.iconify.design/cryptocurrency-color/xlm.svg"> | <img alt="AWS" height="38" width="38" src="https://api.iconify.design/skill-icons/aws-light.svg"> <img alt="Docker" height="38" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"> |
+| <img alt="AI" height="38" width="38" src="https://api.iconify.design/fluent-emoji/sparkles.svg"> <img alt="Claude" height="38" width="38" src="https://api.iconify.design/logos/claude-icon.svg"> <img alt="Gemini" height="38" width="38" src="https://api.iconify.design/logos/google-gemini.svg"> <img alt="ChatGPT" height="38" width="38" src="https://api.iconify.design/simple-icons/openai.svg?color=%23ffffff"> <img alt="GitHub Copilot" height="38" width="38" src="https://api.iconify.design/octicon/copilot-24.svg?color=%23ffffff"> <img alt="Devin" height="38" width="38" src="https://api.iconify.design/fluent-emoji/robot.svg"> | <img alt="Blockchain" height="38" width="38" src="https://api.iconify.design/flat-color-icons/mind-map.svg"> <img alt="Stellar" height="38" width="38" src="https://api.iconify.design/token/stellar.svg?color=%23ffffff"> <img alt="AWS" height="38" width="38" src="https://api.iconify.design/skill-icons/aws-light.svg"> <img alt="Docker" height="38" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"> |
  
 <!--
 **ilanacabral/ilanacabral** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
