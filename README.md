@@ -16,7 +16,7 @@
 
 | Blockchain | Cloud & DevOps |
 | :--- | :--- |
-| <img alt="Blockchain" height="38" width="38" src="https://api.iconify.design/flat-color-icons/mind-map.svg"> <img alt="Stellar" height="38" width="38" src="https://api.iconify.design/token-branded/stellar.svg"> | <img alt="AWS" height="38" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"> <img alt="Docker" height="38" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"> |  
+| <img align="center" alt="Ilana-Stellar" height="40" width="40" src="https://api.iconify.design/token/stellar.svg?color=%23ffffff"> | <img alt="AWS" height="38" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"> <img alt="Docker" height="38" width="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"> |  
 
  
 <!--
